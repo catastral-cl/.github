@@ -3,7 +3,7 @@
 Si encuentras una vulnerabilidad en un proyecto de **catastral-cl** (en el código de un repositorio o en lo que se sirve
 en `lab.catastral.cl`), avísanos antes de publicarla.
 
-- Escribe a **cris@catastral.cl** con el asunto «Seguridad: <proyecto>».
+- Escribe a **cris@catastral.cl** con el asunto «Seguridad: nombre del proyecto».
 - Cuenta qué encontraste, cómo reproducirlo y qué impacto crees que tiene.
 - Respondemos dentro de 5 días hábiles y te contamos cómo lo corregimos.
 
