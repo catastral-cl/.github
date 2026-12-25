@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Vulnerabilidad o dato personal expuesto
+    url: https://github.com/catastral-cl/.github/blob/main/SECURITY.md
+    about: No abras un issue público; escribe al correo indicado en SECURITY.md
