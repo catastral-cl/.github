@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/catastral-cl/espacio-abierto/main/marca/logo-catastral.svg" width="96" alt="Catastral"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/catastral-cl/espacio-abierto/main/marca/lab_h.svg" width="260" alt="Lab Catastral"></p>
 
 ## Espacio abierto de catastral.cl
 
